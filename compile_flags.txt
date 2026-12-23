@@ -1,0 +1,4 @@
+-xobjective-c++
+-std=gnu++20
+-fobjc-arc
+-IPotery

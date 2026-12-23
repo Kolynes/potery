@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "${workspaceFolder}/run.sh --build-only",
+            "problemMatcher": "$gcc",
+            "group": "build",
+            "presentation": { "clear": true }
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "command": "${workspaceFolder}/run.sh",
+            "problemMatcher": "$gcc",
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "clear": true, "focus": true }
+        },
+        {
+            "label": "run (release)",
+            "type": "shell",
+            "command": "${workspaceFolder}/run.sh --release",
+            "problemMatcher": "$gcc",
+            "group": "build",
+            "presentation": { "clear": true, "focus": true }
+        }
+    ]
+}

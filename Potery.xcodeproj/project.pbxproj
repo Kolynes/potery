@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8F285220309BD5890095B004 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F28521F309BD5890095B004 /* Metal.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		8F53942A30964931001D958B /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -19,7 +23,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		8F53942C30964931001D958B /* Potery */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Potery; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F28521F309BD5890095B004 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		8FD35ED430C5F6A1004DAAAB /* Potery */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Potery; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,26 +40,28 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8F285220309BD5890095B004 /* Metal.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		8F28521E309BD5890095B004 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8F28521F309BD5890095B004 /* Metal.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		8F53942330964931001D958B = {
 			isa = PBXGroup;
 			children = (
 				8F53942E30964931001D958B /* Potery */,
-				8F53942D30964931001D958B /* Products */,
+				8F28521E309BD5890095B004 /* Frameworks */,
+				8FD35ED430C5F6A1004DAAAB /* Potery */,
 			);
-			sourceTree = "<group>";
-		};
-		8F53942D30964931001D958B /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				8F53942C30964931001D958B /* Potery */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -79,7 +86,7 @@
 			packageProductDependencies = (
 			);
 			productName = Potery;
-			productReference = 8F53942C30964931001D958B /* Potery */;
+			productReference = 8FD35ED430C5F6A1004DAAAB /* Potery */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -106,7 +113,7 @@
 			mainGroup = 8F53942330964931001D958B;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 8F53942D30964931001D958B /* Products */;
+			productRefGroup = 8F53942330964931001D958B;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -246,6 +253,7 @@
 		8F53943430964931001D958B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = TRACZSY9GM;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -256,6 +264,7 @@
 		8F53943530964931001D958B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = TRACZSY9GM;
 				ENABLE_HARDENED_RUNTIME = YES;
